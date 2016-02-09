@@ -66,6 +66,7 @@ Following are the hardware requirements for Barrier to Entry:
       GPU                NVIDIA GTX 970 / AMD 290 equivalent or greater
       Display            Oculus DK2 or later model
       Sound Card         Optional
+      Peripheral         Razer Hydra by Sixense
 
 Following are the software requirements for Barrier to Entry:
 

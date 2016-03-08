@@ -58,7 +58,7 @@ Barrier to Entry is a virtual reality game, and as a result many of the requirem
 
 Following are the hardware requirements for Barrier to Entry:
 
-      Catagory           Requirement
+      Category           Requirement
       ----------------   -----------------
       Processor          Intel i5-4590 equivalent or greater
       Hard Drive Space   3GB or more
@@ -70,7 +70,7 @@ Following are the hardware requirements for Barrier to Entry:
 
 Following are the software requirements for Barrier to Entry:
 
-      Catagory          Requirement
+      Category          Requirement
       ----------------  -----------------
       OS                Windows 8 or 10
       Oculus Runtime    PC Runtime for Windows v0.8.0.0-beta

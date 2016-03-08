@@ -11,4 +11,4 @@
   * **4.4 Project Schedule**
      - 4.4.1 PERT / GANT Chart
      - 4.4.2 Task / Resource Table
-     - 4.4.3 Class Schedule
+     - 4.4.3 Class Schedule (optional)

@@ -47,23 +47,79 @@ I'm assuming they have a phone, internet on that phone, are comfortable with usi
 
 ### Problem 8.1: _Two integers are...the isRelativelyPrime method._
 
+```
+
+    "use strict"
+    let test_isRelativelyPrime = function(expected, actual) {
+        let output = (expected === actual)?"passed.":`failed. \n\tExpected value: ${expected} \n\t  Actual value: ${actual}`;
+        console.log(`Test ${output}`);
+    }
+
+```
 
 
 ### Problem 8.3: _What testing techniques...under what circumstances?_
 
-
+I used black-box testing, as it is designed around test cases. Although white box testing would be overkill for such a simple program, and exhaustive simply isn't possible aside from testing for all _kinds_ of inputs (so, effectively black-box testing), grey box testing could be useful in order to predict where things might go wrong and design tests based off of that.
 
 ### Problem 8.5: _The following code shows...from the testing code?_
 
+```
 
+    // The following uses Node.js
+    "use strict"
+
+    require('./problem8_1');
+
+    // Return true if a and b are relatively prime.
+    let AreRelativelyPrime = function( a, b ) {
+       // Only 1 and -1 are relatively prime to 0.
+       if( a == 0 ) return ((b == 1) || (b == -1));
+       if( b == 0 ) return ((a == 1) || (a == -1));
+
+       let gcd = GCD( a, b );
+       return ((gcd == 1) || (gcd == -1));
+    };
+
+    // Use Euclid's algorithm to calculate the
+    // greatest common divisor (GCD) of two numbers.
+    // See https://en.wikipedia.org/wiki/Euclidean_algorighm
+    let GCD = function( a, b ) {
+       a = Math.abs( a );
+       b = Math.abs( b );
+
+       // if a or b is 0, return the other value.
+       if( a == 0 ) return b;
+       if( b == 0 ) return a;
+
+       for( ; ; )
+       {
+          let remainder = a % b;
+          if( remainder == 0 ) return b;
+          a = b;
+          b = remainder;
+       };
+    };
+
+    let test = (x, y, e) => test_isRelativelyPrime(e, AreRelativelyPrime(x, y));
+
+    test(10, 9, true);
+    test(10, 10, false);
+    test(50, 40, false);
+    test(50, 49, true);
+
+```
+
+I found no problems with my initial test code, and I gained nothing aside from a brief coding warm-up.
 
 ### Problem 8.9: _Exhaustive testing actually falls into one ot the catagoris black-box, white-box, or gray-box. Which one is it and why?_
 
-
+I would say it falls under black-box testing. Here we have a testing strategy that intends to test data, except with exhaustive testing it tests all possible data combinations. It doesn't rely on any knowledge of the program's inner workings.
 
 ### Problem 8.11: _Suppose you have...are still at large?_
 
-
+...with magic.
 
 ### Problem 8.12: _What happens to...number of bugs?_
 
+...magic happens.

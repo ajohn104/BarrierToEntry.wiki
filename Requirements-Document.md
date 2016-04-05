@@ -15,7 +15,8 @@ All functional requirements for the game are structured under the sections of Gr
 - A button to exit the game (main menu)
 - A button to resume a match (pause menu)
 - A button to exit to the main menu (pause menu)
-- A button to view controls (pause menu)
+- A button to view controls (pause menu) 
+
 ####1.2.1.2 The GUI shall be available at all times, both between matches and during matches
 ####1.2.1.3 The GUI shall support virtual reality headset input for interaction with GUI
 ####1.2.1.4 The GUI shall support controller input for interaction with GUI
